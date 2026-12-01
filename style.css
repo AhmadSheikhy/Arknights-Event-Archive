@@ -1,0 +1,120 @@
+
+:root {
+    --main-color: #bbf482;
+    --secondary-color: #1506527a;
+    --text-color: #bddbd3;
+    --name-color:#1d0738;
+    --font: 'Nuber'
+}
+
+* {
+    font-family: var(--font);
+    font-size: clamp(0.8rem,1.4vw,2vw);
+}
+body {
+    background-image: url('assets/Morpheus/back.jpg');
+    background-color: var(--main-color);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+legend {
+    color: var(--main-color);
+    font-size: 120%;
+    margin-left: 10%;
+    font-family: 'Oswald';
+}
+
+fieldset {
+    border-radius: 1rem;
+    border-color: var(--secondary-color);
+    border-width: 4px;
+    margin: 10%;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+.opfield {
+    margin-left: 0; margin-right: 0; border-width: 2px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 250%;
+    font-family: 'Cormorant';
+    font-weight: bold;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 1rem;
+    background-color: #91efc963;
+    box-shadow: -5px 0px 1px #1d0738;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.spp {
+    box-shadow: -2px 0px 0px #1d0738;
+    padding-left: 1%;
+}
+.long {
+    box-shadow: -2px 0px 0px #1d0738;
+    padding-left: 1%;
+    margin-left: 2%;
+    margin-right: 2%;
+
+}
+u {
+    color: #d5f7ee;
+    cursor: help;
+}
+
+.opimg {
+    width: 65vw;
+    border-radius: 1rem;
+    display: block;
+    margin-inline: auto;
+    cursor: zoom-in; 
+}
+
+#lightbox {
+border: 0;
+padding: 0;
+background: transparent;
+max-width: 95vw;
+max-height: 95vh;
+overflow: visible;
+}
+
+#lightbox::backdrop {
+background: rgba(0, 0, 0, 0.8);
+}
+
+#lightbox img {
+display: block;
+max-width: 95vw;
+max-height: 95vh;
+width: auto;
+height: auto;
+object-fit: contain;
+cursor: zoom-out;
+}
+
+@font-face {
+    font-family: 'Nuber';
+    src: url('Fonts/NuberNext-Regular-BF63c8a0fb4a7c5.otf');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Cormorant';
+    src: url('Fonts/CormorantGaramond-Italic.ttf');
+    font-display: swap;
+}        
+@font-face {
+    font-family: 'Oswald';
+    src: url('Fonts/Oswald-Medium.otf');
+    font-display: swap;
+}
