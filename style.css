@@ -63,8 +63,11 @@ section {
 }
 
 .spp {
-    box-shadow: -2px 0px 0px #1d0738;
     padding-left: 1%;
+}
+
+.spp.right{
+    border-left: 2px solid #1d0738;
 }
 .long {
     box-shadow: -2px 0px 0px #1d0738;
