@@ -38,14 +38,14 @@
             <br><legend style="margin-left: 5%;">Stats</legend>
             <section  id="stats">
                 <div>
-                    <p class="spp">HP: </p>
-                    <p class="spp">ATK: </p>
-                    <p class="spp">DEF: </p>
-                    <p class="spp">RES: </p>
+                    <p class="spp">HP: 1732</p>
+                    <p class="spp">ATK: 675+60</p>
+                    <p class="spp">DEF: 138</p>
+                    <p class="spp">RES: 20</p>
                 </div>
                 <div>
                     <p class="spp right">Redeployment Time: 70s</p>
-                    <p class="spp right">DP Cost: 21</p>
+                    <p class="spp right">DP Cost: 19/21</p>
                     <p class="spp right">Block: 1</p>
                     <p class="spp right">Attack Interval: 1.6s</p>
                 </div>
@@ -62,33 +62,42 @@
             <section  id="talent" style="display: flex;">
                 <div>
                     <p class="spp">Talent 1: </p>
-                    <p class="long">When enemies within Attack Range are defeated, summons a "Carlton" (up to a maximum number of summons). If the maximum number of summons is reached, an extra Carlton stacks onto an existing one. When a Carlton is defeated, it has a certain chance to regenerate (guaranteed to regenerate if defeated by Morpheus).</p>
+                    <p class="long">When an enemy within attack range is defeated, summon one Carlton, up to 4; if unable to summon again, one Carlton gains an additional stack; after Carlton is defeated, it has a 60%  [68%] chance to respawn (guaranteed to respawn if defeated by Morpheus).</p>
                     <p class="spp">Talent 2: </p>
-                    <p class="long"></p>
+                    <p class="long">When Carlton is defeated, it crashes into a random nearby enemy, causing that enemy to take Arts damage equal to 10% [14%] of Morphis's ATK every 0.1 seconds (lasting 0.5 seconds, non-stackable); when Carlton deals damage to an enemy, Morpheus ignores 0.8 [1.0] of that enemy's RES (stacks up to 15 [18] times).</p>
                 </div><br>
             </section> 
 
             <br><legend style="margin-left: 5%;">Skills</legend>
             <section  id="talent" style="display: flex;">
                 <div>
-                    <p class="spp">Skill 1: </p>
-                    <p class="long"></p>
-                    <p class="spp">Skill 2: </p>
-                    <p class="long"></p>
-                    <p class="spp">Skill 3: </p>
-                    <p class="long"></p>
+                    <p class="spp"><b>Skill 1</b>: Stars Hanging High</p>
+                    <p class="spc">Initial SP 5, SP Cost 10, Duration None, Auto Recovery, Manual</p>
+                    <p class="long">Deal Arts damage equal to 600% of ATK to enemy units and Carlton within attack range. When Carlton is defeated, the next use of this skill deals 15% increased damage (stacks up to 5 times).</p>
+                    <p class="long"><i>Can charge 2 times; can attack sleeping enemies.</i></p>
+                    <br>
+                    <p class="spp"><b>Skill 2</b>: Quiet Alarm Clock</p>
+                    <p class="spc">Initial SP 18, SP Cost 30, Duration 40s, Auto Recovery, Manual</p>
+                    <p class="long">ATK +200%, ASPD +75, and attacks 4 enemies simultaneously. Morpheus's and Carlton's attacks has a 20% chance to put the target to sleep for 4 seconds; Carlton summon limit +3; during the skill, enemies' sleep becomes Nightmare, and Morpheus prioritizes attacking enemies in Nightmare; when an enemy wakes from Nightmare, Morpheus deals Arts damage equal to 300% AoE Arts Damage around it.</p>
+                    <p class="long"><i>When an enemy enters Nightmare, additionally summon one Carlton at its location as a priority</i></p>
+                    <br>
+                    <p class="spp"><b>Skill 3</b>: Endless Sweet Dream</p>
+                    <p class="spc">Initial SP 30, SP Cost 37, Duration 35s, Auto Recovery, Manual</p>
+                    <p class="long">Attack range expands; ATK +160%; attacks 2 targets simultaneously, dealing Arts damage equal to 230% of ATK, and deals Arts damage equal to 105% of ATK to other enemies around the target and to Carlton; immediately summons 4 Carltons and Carlton summon limit +2; when defeated, there is a 25% chance to generate 1 additional Carlton in another position.</p>
+                    <p class="long"><i>During the skill, 90% of the Physical and Arts damage Morpheus takes is directly transferred to the Carlton with the lowest HP to bear; can attack sleeping enemies.</i></p>                
+                    <p class="long"><i>When an operator is deployed on the tile occupied by a Carlton, the Carlton is knocked down.</i></p>                 
                 </div>
             </section> 
 
             <br><legend style="margin-left: 5%;">Module</legend>
             <section  id="talent" style="display: flex;">
                 <div>
-                    <p class="spp">Trait: </p>
-                    <p class="long"></p>
-                    <p class="spp">Talent Upgrade: </p>
-                    <p class="long"></p>
-                    <p class="spp">Talent Upgrade: </p>
-                    <p class="long"></p>
+                    <p class="spp"><b>Trait:</b> HP +100, ATK +40</p>
+                    <p class="long">Attacks deal Arts damage; can generate summons by defeating enemies; can attack enemies blocked by its own summons, and ATK is increased to 115%.</p>
+                    <p class="spp"><b>Talent Upgrade:</b> HP +140, ATK +50</p>
+                    <p class="long">When Carlton is defeated, it crashes into a random nearby enemy, causing that enemy to take Arts damage equal to 13% of Morphis's ATK every 0.1 seconds (lasting 0.5 seconds, non-stackable); when Carlton deals damage to an enemy, Morpheus ignores 0.9 of that enemy's RES (stacks up to 15 times).</p>
+                    <p class="spp"><b>Talent Upgrade:</b> HP +180, ATK +60</p>
+                    <p class="long">When Carlton is defeated, it crashes into a random nearby enemy, causing that enemy to take Arts damage equal to 15% of Morphis's ATK every 0.1 seconds (lasting 0.5 seconds, non-stackable); when Carlton deals damage to an enemy, Morpheus ignores 1.0 of that enemy's RES (stacks up to 15 times).</p>
                 </div>
             </section> 
         </fieldset>

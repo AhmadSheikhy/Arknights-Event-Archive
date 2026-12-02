@@ -62,12 +62,24 @@ section {
     margin-right: 5%;
 }
 
+p {
+    border-radius: 0.1rem;
+    text-shadow: 1px 1px #1d07384d;
+}
 .spp {
     padding-left: 1%;
 }
 
 .spp.right{
     border-left: 2px solid #1d0738;
+}
+
+.spc {
+    box-shadow: -2px 0px 0px #1d0738;
+    padding-left: 1%;
+    margin-left: 2%;
+    margin-right: 2%;
+    font-weight: bold;
 }
 .long {
     box-shadow: -2px 0px 0px #1d0738;
@@ -79,6 +91,10 @@ section {
 u {
     color: #d5f7ee;
     cursor: help;
+}
+
+i {
+    color: #f7e8d5bc;
 }
 
 .opimg {
