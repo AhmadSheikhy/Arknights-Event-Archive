@@ -1,9 +1,11 @@
 
 :root {
-    --main-color: #bbf482;
-    --secondary-color: #1506527a;
-    --text-color: #bddbd3;
-    --name-color:#1d0738;
+    --main-color: #C2EBC5;
+    --back-color: #1a2f3b9e;
+    --text-color: #EAE9CB ;
+    --long-text-color: #B6C2AD;
+    --title-color:#F4F69F;
+    --shadow-color: #0C141D;
     --font: 'Nuber'
 }
 
@@ -29,11 +31,11 @@ legend {
 
 fieldset {
     border-radius: 1rem;
-    border-color: var(--secondary-color);
+    border-color: var(--back-color);
     border-width: 4px;
-    margin: 10%;
-    background-color: var(--secondary-color);
-    color: var(--text-color);
+    margin: 7%;
+    background-color: var(--back-color);
+    color: var(--long-text-color);
 }
 
 @media (max-width: 700px) {
@@ -43,58 +45,62 @@ fieldset {
 }
 .opfield {
     margin-left: 0; margin-right: 0; border-width: 2px;
+    margin-top: 3%;
 }
 
-h2 {
-    text-align: center;
-    font-size: 250%;
+.h2 {
+    margin-inline: auto;
+    font-size: 350%;
     font-family: 'Cormorant';
     font-weight: bold;
+    color: var(--title-color);
+    text-shadow: 2px 2px var(--back-color);
+
 }
 
 section {
     display: grid;
     grid-template-columns: 1fr 1fr;
     border-radius: 1rem;
-    background-color: #91efc963;
-    box-shadow: -5px 0px 1px #1d0738;
+    background-color: var(--back-color);
+    box-shadow: -5px 0px 1px var(--shadow-color);
     margin-left: 5%;
     margin-right: 5%;
 }
 
 p {
     border-radius: 0.1rem;
-    text-shadow: 1px 1px #1d07384d;
+    text-shadow: 1px 1px var(--shadow-color);
 }
 .spp {
     padding-left: 1%;
 }
 
 .spp.right{
-    border-left: 2px solid #1d0738;
+    border-left: 2px solid var(--shadow-color);
 }
 
 .spc {
-    box-shadow: -2px 0px 0px #1d0738;
+    box-shadow: -2px 0px 0px var(--shadow-color);
     padding-left: 1%;
     margin-left: 2%;
     margin-right: 2%;
     font-weight: bold;
 }
 .long {
-    box-shadow: -2px 0px 0px #1d0738;
+    box-shadow: -2px 0px 0px var(--shadow-color);
     padding-left: 1%;
     margin-left: 2%;
     margin-right: 2%;
 
 }
 u {
-    color: #d5f7ee;
+    color: var(--title-color);
     cursor: help;
 }
 
 i {
-    color: #f7e8d5bc;
+    color: var(--text-color);
 }
 
 .opimg {
